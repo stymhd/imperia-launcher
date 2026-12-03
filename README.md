@@ -2,6 +2,8 @@
 
 Hier kannst du nachlesen, was der Imperia Launcher mit deinem Microsoft-Konto und deinem PC macht. Veröffentlicht sind die Teile für Anmeldung, Downloads und Spielstart.
 
+Den Launcher gibt es nur auf [www.stymhd.de/launcher](https://www.stymhd.de/launcher). Andere Downloads sind nicht von uns.
+
 Stand: Launcher 1.1.52. Es sind dieselben Dateien wie im fertigen Launcher.
 
 ## Deine Anmeldedaten
