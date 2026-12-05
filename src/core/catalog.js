@@ -1,6 +1,8 @@
 // Geprüfte Mod-Liste. Nur Mods ohne unfairen Spielvorteil (keine Freecam, X-Ray, Auto-Totem,
-// Minimap-Radar-Cheats, Bobby-Chunk-Caching, Auto-Sortieren, Freie Kamera, PvP-Zielhilfen usw.).
-// Distant Horizons ist ausdrücklich erlaubt.
+// Minimap-Radar-Cheats, Auto-Sortieren, Freie Kamera, PvP-Zielhilfen usw.).
+// Distant Horizons ist ausdrücklich erlaubt, Bobby seit 05.12.2026 auch: Er zeigt nur Chunks, die man schon gesehen hat –
+// Erze verschleiert der Server (Paper-Anti-X-Ray), im Zwischenspeicher steht also nichts Verwertbares.
+// excludes: Mods, die nicht zusammen laufen sollen (Schalter des einen schaltet den anderen aus).
 // Benötigte Bibliotheken (z. B. Fabric Language Kotlin, YACL, Cloth Config) werden automatisch nachgeladen.
 'use strict';
 
@@ -79,6 +81,7 @@ const MOD_CATALOG = [
   { slug: 'cubes-without-borders', name: 'Cubes Without Borders', desc: 'Randloser Vollbildmodus', group: 'extra' },
   { slug: 'e4mc', name: 'e4mc', desc: 'LAN-Welten übers Internet teilen', group: 'extra' },
   { slug: 'distanthorizons', name: 'Distant Horizons', desc: 'Riesige Sichtweite durch LOD-Rendering', group: 'extra' },
+  { slug: 'bobby', name: 'Bobby', desc: 'Merkt sich gesehene Chunks – größere Sichtweite als der Server', group: 'extra' },
   // Oberfläche & Komfort
   { slug: 'jade', name: 'Jade', desc: 'Zeigt, worauf du schaust (Block/Entity-Infos)', group: 'extra' },
   { slug: 'held-item-tooltips', name: 'Held Item Tooltips', desc: 'Infos zum Item in der Hand', group: 'extra' },
@@ -101,6 +104,9 @@ const MOD_CATALOG = [
   { slug: 'midnightcontrols', name: 'MidnightControls', desc: 'Controller & Touch-Steuerung', group: 'extra' },
   // Optik & Sound
   { slug: 'nicer-skies', name: 'Nicer Skies', desc: 'Nebel & funkelnde Sterne am Himmel', group: 'extra' },
+  { slug: 'nuit', name: 'Nuit', desc: 'Eigene Himmel aus Ressourcenpaketen', group: 'extra' },
+  { slug: 'nuit-interop', name: 'Nuit Interop', desc: 'Nuit zeigt auch OptiFine-Himmel (z. B. Anime-Himmel)', group: 'extra', excludes: ['skyboxify'] },
+  { slug: 'skyboxify', name: 'Skyboxify', desc: 'OptiFine-Himmel aus Ressourcenpaketen', group: 'extra', excludes: ['nuit-interop'] },
   { slug: 'chunks-fade-in', name: 'Chunks Fade In', desc: 'Chunks blenden weich ein', group: 'extra' },
   { slug: 'fallingleaves', name: 'Falling Leaves', desc: 'Fallende Blätter', group: 'extra' },
   { slug: 'lambdabettergrass', name: 'LambdaBetterGrass', desc: 'Schöneres Gras & Schnee', group: 'extra' },
