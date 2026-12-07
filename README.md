@@ -4,7 +4,7 @@ Hier kannst du nachlesen, was der Imperia Launcher mit deinem Microsoft-Konto un
 
 Den Launcher gibt es nur auf [www.stymhd.de/launcher](https://www.stymhd.de/launcher). Andere Downloads sind nicht von uns.
 
-Stand: Launcher 1.1.66. Es sind dieselben Dateien wie im fertigen Launcher.
+Stand: Launcher 1.1.67. Es sind dieselben Dateien wie im fertigen Launcher.
 
 ## Deine Anmeldedaten
 
