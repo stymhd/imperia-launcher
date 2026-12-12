@@ -1,5 +1,7 @@
 // Geprüfte Mod-Liste. Nur Mods ohne unfairen Spielvorteil (keine Freecam, X-Ray, Auto-Totem,
-// Minimap-Radar-Cheats, Auto-Sortieren, Freie Kamera, PvP-Zielhilfen usw.).
+// Minimap-Radar-Cheats, Auto-Sortieren, Freie Kamera, PvP-Zielhilfen usw.). Seit 07.12.2026 auch ohne Mouse Tweaks
+// (Items per Ziehen/Mausrad automatisch verschieben) – nichts, was Items selbsttätig bewegt oder ausrüstet.
+// Wer eine entfernte Mod noch hat: syncMods löscht sie beim nächsten Start (sie stand im Mod-Stand des Launchers).
 // Distant Horizons ist ausdrücklich erlaubt, Bobby seit 05.12.2026 auch: Er zeigt nur Chunks, die man schon gesehen hat –
 // Erze verschleiert der Server (Paper-Anti-X-Ray), im Zwischenspeicher steht also nichts Verwertbares.
 // excludes: Mods, die nicht zusammen laufen sollen (Schalter des einen schaltet den anderen aus).
@@ -53,7 +55,6 @@ const MOD_CATALOG = [
   { slug: 'reeses-sodium-options', name: "Reese's Sodium Options", desc: 'Übersichtlicheres Sodium-Menü', group: 'extra' },
   { slug: 'appleskin', name: 'AppleSkin', desc: 'Zeigt Sättigung von Essen', group: 'extra' },
   { slug: 'shulkerboxtooltip', name: 'Shulker Box Tooltip', desc: 'Vorschau von Shulker-Inhalten', group: 'extra' },
-  { slug: 'mouse-tweaks', name: 'Mouse Tweaks', desc: 'Komfortableres Inventar-Handling', group: 'extra' },
   { slug: 'litematica', name: 'Litematica', desc: 'Baupläne (Schematics) als Vorlage einblenden – ohne Drucker', group: 'extra' },
   { slug: 'jei', name: 'Just Enough Items', desc: 'Rezeptbuch für alle Items', group: 'extra' },
   { slug: 'durability-tooltip', name: 'Durability Tooltip', desc: 'Haltbarkeit im Tooltip', group: 'extra' },
